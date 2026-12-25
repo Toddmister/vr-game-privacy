@@ -6,7 +6,7 @@ title: Privacy Policy
 **App:** Kinbound (test version)
 **Who is responsible for your data:** Todd Shafar, United Kingdom
 **Contact:** Toddshafar@outlook.com
-**Last updated:** 24 December 2026
+**Last updated:** 25 December 2026
 
 This policy says what the game collects, why, who sees it, how long it is kept, and how to have it deleted. The game is for people aged 13 and over.
 
@@ -55,6 +55,7 @@ Your character's mouth moves with the sound of your voice. We don't use face or 
 | What you do in the game, such as what you pick up, throw, cast or hit, and who you mute and how loud you set them | Your headset | To run the game |
 | Your IP address and connection times | Your internet connection | To connect you, and to protect the server from attacks and overload |
 | Performance figures, such as frame rate, how long pictures take, connection quality, and whether body tracking works | Your headset | To find and fix problems |
+| If the game froze or crashed: when, what the game was doing at that moment, its version, your headset's model, how much memory it used, how many players and items were around, and a few of your settings, such as refresh rate and whether echoes or tracking were on **(new)** | Your headset | To find and fix problems. Sent to our server the next time you join. It holds no voice, name or account number |
 | When you were last on our server, with your name, Meta user ID for this game and device ID **(new)** | Meta, our server | So that somebody who broke the rules can still be banned after leaving |
 | If you are banned: the same, the reason, the start and end, the name of the admin who did it, and Meta's number for the ban **(new)** | Our server, Meta | To carry out the ban, and to review or lift it |
 
@@ -100,8 +101,9 @@ Our server and Meta may be in a different country from you, including outside th
 | What you do in the game, mutes and volumes on our server | Until you leave the server or it restarts |
 | Name, Meta user ID for this game, device ID and last visit **(new)** | 30 days after your last visit |
 | Bans **(new)** | Until the ban ends or is lifted. The device ID in it is removed after 30 days. Older copies of the list are deleted after 30 days, except the newest one, which is kept until it is replaced |
-| Server logs: player numbers, performance figures, connection times, problems, and names in what admins do and in bans | Up to 30 days |
+| Server logs: player numbers, performance figures, reports of freezes and crashes, connection times, problems, and names in what admins do and in bans | Up to 30 days |
 | Emails you send us about your data | As long as we need to deal with your request and show that we did |
+| A report of a freeze or crash that waits to be sent **(new)** | On your headset, until it is sent or you delete the game |
 | Your settings, height, muted players and how loud you set each player | On your headset, until you delete the game or its data |
 
 If we add saved progress or purchases, we will update this policy first.
@@ -119,7 +121,7 @@ This is free and open to everyone, wherever you live.
 |---|---|
 | To provide the game you asked to play (contract) | Account, name and picture, movements, playing, connecting, voice chat |
 | Your permission (consent), which you can take back at any time | Microphone, hand tracking and body tracking |
-| Our legitimate interest in a safe, fair and working game | Checks against cheating, bans, recent players, server logs and performance figures |
+| Our legitimate interest in a safe, fair and working game | Checks against cheating, bans, recent players, server logs, performance figures and reports of freezes and crashes |
 | The law requires it | Answering authorities and requests about your rights |
 
 ## Your rights
